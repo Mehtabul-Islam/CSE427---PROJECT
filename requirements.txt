@@ -1,0 +1,12 @@
+# Python tools needed for CSE427_Group_2.ipynb
+# Google Colab already has most of these. The notebook installs mord, interpret and optuna by itself.
+numpy
+pandas<3
+scipy
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+mord
+interpret
+optuna
